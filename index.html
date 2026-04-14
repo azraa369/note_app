@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Note App MVP</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <h1>Not Defteri MVP</h1>
+        <p>GitHub Pages için hazır statik versiyon.</p>
+      </header>
+
+      <div id="auth-section" class="card">
+        <h2 id="auth-title">Giriş Yap</h2>
+        <form id="auth-form">
+          <label>
+            Email
+            <input id="email" type="email" required />
+          </label>
+          <label>
+            Şifre
+            <input id="password" type="password" required />
+          </label>
+          <button type="submit" class="primary-button">Gönder</button>
+        </form>
+        <p id="auth-error" class="error"></p>
+        <button id="toggle-auth" class="text-button">Hesabın yok mu? Kayıt ol</button>
+      </div>
+
+      <div id="app-section" class="hidden">
+        <div class="top-bar">
+          <div>
+            <h2>Notların</h2>
+            <p id="welcome-text"></p>
+          </div>
+          <button id="logout-button" class="secondary-button">Çıkış</button>
+        </div>
+
+        <div class="card">
+          <form id="note-form">
+            <label>
+              Başlık
+              <input id="note-title" type="text" required />
+            </label>
+            <label>
+              İçerik
+              <textarea id="note-content" rows="4" required></textarea>
+            </label>
+            <button type="submit" class="primary-button">Not Ekle</button>
+          </form>
+        </div>
+
+        <div id="notes-list" class="notes-grid"></div>
+      </div>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
